@@ -28,3 +28,26 @@ python tracker.py --help
 ## Limitations
 
 This is a snapshot, not continuous monitoring. Public resolvers may return different valid answers due to caching, geographic routing or load balancing. Matching responses do not prove global propagation. Direct DNS queries require network access to public resolvers on port 53.
+
+## Project Demonstration
+
+The following screenshots demonstrate the functionality
+of the DNS Propagation Tracker, including DNS record
+comparison across Google, Cloudflare, Quad9, and OpenDNS,
+TTL reporting, error handling, and command-line usage.
+
+### DNS Propagation Check
+
+![DNS Propagation Check](./propagation-check.png)
+
+### MX Record Comparison
+
+![MX Record Check](./mx-record-check.png)
+
+### Error Handling
+
+![Error Handling](./error-handling1.png)
+
+### Command-Line Interface
+
+![Help Menu](./help-menu1.png)
